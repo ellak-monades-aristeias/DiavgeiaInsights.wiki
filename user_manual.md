@@ -85,7 +85,7 @@ return [
 
 Η σελίδα με τους διαθέσιμους Οργανισμούς
 
-![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/04_admin_panel01.jpg?raw=true>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/08_about.jpg?raw=true>)
 
 Η σελίδα με τα Σχετικά του προγράμματος.
 
