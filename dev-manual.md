@@ -286,103 +286,103 @@ ORDER BY ΠΟΣΟ DESC
 
 Ενδεικτικά :
 
-\<div style="text-align: justify;" class="col-lg-4"\>
+`\<div style="text-align: justify;" class="col-lg-4"\>`
 
-**\<h4\> Αποφάσεις ανά ΑΦΜ για Οργανισμό \</h4\>**
+`**\<h4\> Αποφάσεις ανά ΑΦΜ για Οργανισμό \</h4\>**`
 
-\<?php
+`\<?php`
 
-// Form 1 : Decisions per month pew organizations
+`// Form 1 : Decisions per month pew organizations`
 
-echo Html::beginForm('index.php?r=results/resultsb21afm', 'post');
+`echo Html::beginForm('index.php?r=results/resultsb21afm', 'post');`
 
-// 2. Show selected Organisations
+`// 2. Show selected Organisations`
 
-echo '\<label class="control-label"\>Οργανισμοί\</label\>';
+`echo '\<label class="control-label"\>Οργανισμοί\</label\>';`
 
-echo Select2::widget([
+`echo Select2::widget([`
 
-'name' =\> 'select\_orgs',
+`'name' =\> 'select\_orgs',`
 
-'data' =\> \$currentOrgs,
+`'data' =\> \$currentOrgs,`
 
-'value' =\> '',
+`'value' =\> '',`
 
-'options' =\> [
+`'options' =\> [`
 
-'placeholder' =\> 'Οργανισμός...',
+`'placeholder' =\> 'Οργανισμός...',`
 
-'multiple' =\> false
+`'multiple' =\> false`
 
-],
+`],`
 
-]);
+`]);`
 
-?\>
+`?\>`
 
-\<br\>
+`\<br\>`
 
-\<?php
+`\<?php`
 
-echo Html::submitButton('Εμφάνιση')
+`echo Html::submitButton('Εμφάνιση')`
 
-?\>
+`?\>`
 
-\<br\>
+`\<br\>`
 
-\<?php
+`\<?php`
 
-echo Html::endForm();
+`echo Html::endForm();`
 
-?\>
+`?\>`
 
-\<p\>
+`\<p\>`
 
-\</p\>
+`\</p\>`
 
-\</div\>
+`\</div\>`
 
 Στο αρχείο **controllers/ResultsController.php** προσθέτουμε μια συνάρτηση (actionResultsb21afm) για τον έλεγχο της νέας σελίδας. Εδώ ελέγχουμε τι στοιχεία θα έχει η \_POST μεταβλητή της φόρμας μας καθώς κάνουμε και την αποθήκευση τοπικά του ID του οργανισμού στον πίνακα preferences.
 
 Η παράμετρος Resultsb21afmorgID αποθηκεύεται στη ΒΔ για να μπορέσει να λειτουργήσει η λειτουργία σελιδοποίησης στον πίνακα αποτελεσμάτων.
 
-public function actionResultsb21afm()
+`public function actionResultsb21afm()`
 
-{
+`{`
 
-if(!isset(\$\_POST['select\_orgs']) \|\| empty(\$\_POST['select\_orgs'])) {
+`if(!isset(\$\_POST['select\_orgs']) \|\| empty(\$\_POST['select\_orgs'])) {`
 
-\$orgID1 = Preferences::findOne (['pref\_name' =\> 'Resultsb21borgID']);
+`\$orgID1 = Preferences::findOne (['pref\_name' =\> 'Resultsb21borgID']);`
 
-\$orgID = \$orgID1-\>pref\_value;
+`\$orgID = \$orgID1-\>pref\_value;`
 
-Preferences::deleteAll(['pref\_name' =\> 'Resultsb21afmorgID']);
+`Preferences::deleteAll(['pref\_name' =\> 'Resultsb21afmorgID']);`
 
-}
+`}`
 
-else
+`else`
 
-\$orgID = \$\_POST['select\_orgs'];
+`\$orgID = \$\_POST['select\_orgs'];`
 
-Preferences::deleteAll(['pref\_name' =\> 'Resultsb21afmorgID']);
+`Preferences::deleteAll(['pref\_name' =\> 'Resultsb21afmorgID']);`
 
-Yii::\$app-\>view-\>params['Resultsb21afmorgID'] = \$orgID;
+`Yii::\$app-\>view-\>params['Resultsb21afmorgID'] = \$orgID;`
 
-\$pref = new Preferences();
+`\$pref = new Preferences();`
 
-\$pref-\>pref\_name = 'Resultsb21afmorgID';
+`\$pref-\>pref\_name = 'Resultsb21afmorgID';`
 
-\$pref-\>pref\_value = \$orgID;
+`\$pref-\>pref\_value = \$orgID;`
 
-\$pref-\>save();
+`\$pref-\>save();`
 
-return \$this-\>render('resultsb21afm');
+`return \$this-\>render('resultsb21afm');`
 
-}
+`}`
 
 Και τέλος δημιουργούμε το περιεχόμενο του αρχείου **views/resultsb21afm.php**
 
-``<?php`
+\`<?php`
 
 `use yii\\helpers\\Html;`
 
@@ -549,33 +549,57 @@ return \$this-\>render('resultsb21afm');
 `'data' =\> \$data,`
 
 `],`
+
 `]`
+
 `]`
+
 `]);`
+
 `?\>`
 
 `**// Εμφάνιση του πίνακα αποτελεσμάτων**`
 
 `\<hr\>`
+
 `\<?= GridView::widget([`
+
 `'dataProvider'=\> \$dataProvider,`
+
 `//'filterModel' =\> \$searchModel,`
+
 `//'columns' =\> \$gridColumns,`
+
 `'responsive'=\>true,`
+
 `'export'=\>[`
+
 `'fontAwesome'=\>true,`
+
 `'showConfirmAlert'=\>false,`
+
 `'target'=\>GridView::TARGET\_BLANK`
+
 `],`
+
 `'hover'=\>true,`
+
 `'pjax'=\>true,`
+
 `'showPageSummary'=\>true,`
+
 `'panel'=\>[`
+
 `'type'=\>'primary',`
+
 `'heading'=\>'ΠΟΣΑ ΑΝΑ ΑΦΜ ΓΙΑ ΟΡΓΑΝΙΣΜΟ '.\$org`
+
 `]`
+
 `]); ?\>`
 
 `\</div\>`
+
 `\</div\>`
-`\</div\>``
+
+`\</div\>`
