@@ -89,7 +89,6 @@ return [
 
 Η σελίδα με τα Σχετικά του προγράμματος.
 
-### [media/image5.jpg](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/05_admin_panel02.jpg?raw=true>)
 
 Πίνακας Ελέγχου – Διαχείριση
 
