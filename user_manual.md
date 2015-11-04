@@ -73,49 +73,49 @@ return [
 
 Αν π.χ. το root directory δείχνει στο [http://localhost](<http://localhost/>), τότε η εφαρμογή μας θα βρίσκεται στο <http://localhost/basic/web> .
 
-![](<media/image1.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/00_homepage.jpg?raw=true>)
 
 Η αρχική οθόνη της εφαμοργής μας.
 
-![](<media/image2.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/02_login.jpg?raw=true>)
 
 Από το μενού Login, μπορούμε να κάνουμε είσοδο στο σύστημα και να έχουμε περισσότερες επιλογές. Ο default χρήστης και κωδικός είναι ο admin/admin.
 
-![](<media/image3.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/03_organisations.jpg?raw=true>)
 
 Η σελίδα με τους διαθέσιμους Οργανισμούς
 
-![](<media/image4.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/04_admin_panel01.jpg?raw=true>)
 
 Η σελίδα με τα Σχετικά του προγράμματος.
 
-### [media/image5.jpg](<media/image5.jpg>)
+### [media/image5.jpg](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/05_admin_panel02.jpg?raw=true>)
 
 Πίνακας Ελέγχου – Διαχείριση
 
 Στον πίνακα ελέγχου, μπορείτε να ορίσετε τους Οργανισμούς που θέλετε να κατεβάσετε στοιχεία, τον τύπο των αποφάσεων (υποστηρίζεται μόνο Β.2.1), καθώς και το εύρος ημερομηνιών (από-έως).
 
-![](<media/image6.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/06_admin_panel03.jpg?raw=true>)
 
 Πατώντας στο dropdown στοιχείο με τους οργανισμούς, εμφανίζεται η λίστα με τους επιλεγμένους και διαθέσιμους οργανισμούς (\~4200), ενώ υποστηρίζεται και η λειτουργία αναζήτησης.
 
-![](<media/image7.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/07_admin_panel04.jpg?raw=true>)
 
 Πατώντας πάνω σε μια από τις ημερομηνίες, εμφανίζεται το κουτάκι με το ημερολόγιο για πιο εύκολη και κατανοητή είσοδο της ημερομηνίας.
 
-![](<media/image8.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/08_about.jpg?raw=true>)
 
 Αφού έχετε ολοκληρώσει με τη διαδικασία αυτή, πατώντας το πλήκτρο 'Ανανέωση', αποθηκεύονται οι ρυθμίσεις σας στη ΒΔ.
 
 Στο δεξί μέρος της οθόνης, στο πατώντας το πλήκτρο 'Ενημέρωση Από τη Διαύγεια', τρέχει στο παρασκήνιο η διαδικασία ενημέρωσης της ΒΔ από τη Διαύγεια. Η διαδικασία μπορεί να είναι χρονοβόρος, ενώ όσο τρέχει εμφανίζεται στην οθόνη μας το εικονίδιο του 'loading'
 
-![](<media/image9.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/09_resultmain.jpg?raw=true>)
 
 ### Αναζήτηση Αποφάσεων και Αποτελεσμάτων
 
 Στο μενού 'Αναζήτηση' εμφανίζεται η βασική οθόνη αναζήτησης αποφάσεων και στατιστικών. Τα ερωτήματα είναι “προκατασκευασμένα” και οι παράμετροι αναζήτησης δίνονται από τα πεδία.
 
-![](<media/image10.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/10_org_month_01.jpg?raw=true>)
 
 Α. Αποφάσεις ανά μήνα για Οργανισμό.
 
