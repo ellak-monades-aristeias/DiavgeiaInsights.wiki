@@ -549,57 +549,33 @@ return \$this-\>render('resultsb21afm');
 `'data' =\> \$data,`
 
 `],`
-
 `]`
-
 `]`
-
 `]);`
-
 `?\>`
 
 `**// Εμφάνιση του πίνακα αποτελεσμάτων**`
 
 `\<hr\>`
-
 `\<?= GridView::widget([`
-
 `'dataProvider'=\> \$dataProvider,`
-
 `//'filterModel' =\> \$searchModel,`
-
 `//'columns' =\> \$gridColumns,`
-
 `'responsive'=\>true,`
-
 `'export'=\>[`
-
 `'fontAwesome'=\>true,`
-
 `'showConfirmAlert'=\>false,`
-
 `'target'=\>GridView::TARGET\_BLANK`
-
 `],`
-
 `'hover'=\>true,`
-
 `'pjax'=\>true,`
-
 `'showPageSummary'=\>true,`
-
 `'panel'=\>[`
-
 `'type'=\>'primary',`
-
 `'heading'=\>'ΠΟΣΑ ΑΝΑ ΑΦΜ ΓΙΑ ΟΡΓΑΝΙΣΜΟ '.\$org`
-
 `]`
-
 `]); ?\>`
 
 `\</div\>`
-
 `\</div\>`
-
 `\</div\>``
