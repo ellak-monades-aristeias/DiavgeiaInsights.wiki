@@ -93,82 +93,82 @@ return [
 
 Πίνακας Ελέγχου – Διαχείριση
 
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/04_admin_panel01.jpg?raw=true>)
+
 Στον πίνακα ελέγχου, μπορείτε να ορίσετε τους Οργανισμούς που θέλετε να κατεβάσετε στοιχεία, τον τύπο των αποφάσεων (υποστηρίζεται μόνο Β.2.1), καθώς και το εύρος ημερομηνιών (από-έως).
 
-![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/06_admin_panel03.jpg?raw=true>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/05_admin_panel02.jpg?raw=true>)
 
 Πατώντας στο dropdown στοιχείο με τους οργανισμούς, εμφανίζεται η λίστα με τους επιλεγμένους και διαθέσιμους οργανισμούς (\~4200), ενώ υποστηρίζεται και η λειτουργία αναζήτησης.
 
-![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/07_admin_panel04.jpg?raw=true>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/06_admin_panel03.jpg?raw=true>)
 
 Πατώντας πάνω σε μια από τις ημερομηνίες, εμφανίζεται το κουτάκι με το ημερολόγιο για πιο εύκολη και κατανοητή είσοδο της ημερομηνίας.
 
-![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/08_about.jpg?raw=true>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/07_admin_panel04.jpg?raw=true>)
 
 Αφού έχετε ολοκληρώσει με τη διαδικασία αυτή, πατώντας το πλήκτρο 'Ανανέωση', αποθηκεύονται οι ρυθμίσεις σας στη ΒΔ.
 
 Στο δεξί μέρος της οθόνης, στο πατώντας το πλήκτρο 'Ενημέρωση Από τη Διαύγεια', τρέχει στο παρασκήνιο η διαδικασία ενημέρωσης της ΒΔ από τη Διαύγεια. Η διαδικασία μπορεί να είναι χρονοβόρος, ενώ όσο τρέχει εμφανίζεται στην οθόνη μας το εικονίδιο του 'loading'
 
-![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/09_resultmain.jpg?raw=true>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/07_admin_panel04.jpg?raw=true>)
 
 ### Αναζήτηση Αποφάσεων και Αποτελεσμάτων
 
 Στο μενού 'Αναζήτηση' εμφανίζεται η βασική οθόνη αναζήτησης αποφάσεων και στατιστικών. Τα ερωτήματα είναι “προκατασκευασμένα” και οι παράμετροι αναζήτησης δίνονται από τα πεδία.
 
-![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/10_org_month_01.jpg?raw=true>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/09_resultmain.jpg?raw=true>)
 
 Α. Αποφάσεις ανά μήνα για Οργανισμό.
 
-![](<media/image11.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/10_org_month_01.jpg?raw=true>)
 
 Το πρώτο ερώτημα, θέλει σαν παράμετρο έναν από τους οργανισμούς τα στοιχεία των οποίων έχετε ήδη αποθηκεύσει στη Βάση Δεδομένων.
 
 Πατώντας στο πλήκτρο 'Εμφάνιση' περνάμε στη σελίδα αποτελεσμάτων.
 
-![](<media/image12.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/10_org_month_02.jpg?raw=true>)
 
 Η οθόνη αποτελεσμάτων αποτελείται από ένα διάγραμμα όπου εμφανίζονται τα ποσά των αποφάσεων τύπου Β.2.1 (Έγκριση Πληρωμής) ανά μήνα.
 
-![](<media/image13.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/10_org_month_03.jpg?raw=true>)
 
 Επίσης έχουμε και τον πίνακα αποτελεσμάτων όπου έχουμε περισσότερα στοιχεία συνολικό ΠΟΣΟ, ΠΛΗΘΟΣ αποφάσεων και Μέσος Όρος (ΜΟ).
 
-![](<media/image14.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/10_org_month_04.jpg?raw=true>)
 
 Παράλληλα στον πίνακα έχουμε και την επιλογή εμφάνισης όλων των αποτελεσμάτων ή την σελιδοποίησή τους με το πλήκτρο 'Page/All'.
 
-![](<media/image15.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/10_org_month_04.jpg?raw=true>)
 
 Επιπλέον, υπάρχει και η επιλογή εξαγωγής των αποτελεσμάων σε HTML μορφή, σε CSV αρχείο, απλό κείμενο, φύλλο Excel, PDF και JSON, για περαιτέρω επεξεργασία.
 
 Β. Αποφάσεις ανά CPV για Οργανισμό
 
-![](<media/image16.jpg>)
-
-![](<media/image11.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/11_org_cpv_01.jpg?raw=true)
 
 Το δεύτερο ερώτημα, θέλει σαν παράμετρο έναν από τους οργανισμούς τα στοιχεία των οποίων έχετε ήδη αποθηκεύσει στη Βάση Δεδομένων.
 
 Πατώντας στο πλήκτρο 'Εμφάνιση' περνάμε στη σελίδα αποτελεσμάτων.
 
-![](<media/image17.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/11_org_cpv_02.jpg?raw=true>)
 
 Η οθόνη αποτελεσμάτων αποτελείται από ένα διάγραμμα όπου εμφανίζονται τα ποσά των αποφάσεων τύπου Β.2.1 (Έγκριση Πληρωμής) ανά CPV (Common Procurement Vocabulary).
 
-![](<media/image18.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/11_org_cpv_03.jpg?raw=true>)
 
 Τέλος έχουμε τον πίνακα αποτελεσμάτων όπου έχουμε περισσότερα στοιχεία όπως συνολικό ΠΟΣΟ, ΠΛΗΘΟΣ αποφάσεων και Μέσος Όρος (ΜΟ).
 
 Γ. Αποφάσεις ανά Μήνα για CPV και Οργανισμό
 
-![](<media/image19.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/12_org_cpv_month_01.jpg?raw=true>)
 
 Σε αυτό το ερώτημα θα χρειαστούμε πέρα από τον οργανισμό και το CPV που θέλουμε να αναζητήσουμε.
 
-![](<media/image20.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/12_org_cpv_month_02.jpg?raw=true>)
 
 Η οθόνη αποτελεσμάτων αποτελείται από ένα διάγραμμα όπου εμφανίζονται τα ποσά των αποφάσεων τύπου Β.2.1 (Έγκριση Πληρωμής) ανά μήνα για το συγκεκριμένο CPV και οργανισμό.
 
-![](<media/image21.jpg>)
+![](<https://github.com/ellak-monades-aristeias/DiavgeiaInsights/blob/master/PE4_Manuals/usermanual/12_org_cpv_month_03.jpg?raw=true>)
 
 Καθώς και τον πίνακα αποτελεσμάτων όπου έχουμε περισσότερα στοιχεία όπως συνολικό ΠΟΣΟ, ΠΛΗΘΟΣ αποφάσεων και Μέσος Όρος (ΜΟ).
