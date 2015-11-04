@@ -382,224 +382,224 @@ return \$this-\>render('resultsb21afm');
 
 Και τέλος δημιουργούμε το περιεχόμενο του αρχείου **views/resultsb21afm.php**
 
-`<?php
+``<?php`
 
-use yii\\helpers\\Html;
+`use yii\\helpers\\Html;`
 
-use yii\\widgets\\ActiveForm;
+`use yii\\widgets\\ActiveForm;`
 
-use yii\\widgets\\Pjax;
+`use yii\\widgets\\Pjax;`
 
-use app\\models\\Preferences;
+`use app\\models\\Preferences;`
 
-use dosamigos\\chartjs\\ChartJs;
+`use dosamigos\\chartjs\\ChartJs;`
 
-use kartik\\grid\\GridView;
+`use kartik\\grid\\GridView;`
 
-use yii\\data\\SqlDataProvider;
+`use yii\\data\\SqlDataProvider;`
 
-use yii\\db\\Query;
+`use yii\\db\\Query;`
 
-/\* \@var \$this yii\\web\\View \*/
+`/\* \@var \$this yii\\web\\View \*/`
 
-/\* \@var \$model app\\models\\Decisions \*/
+`/\* \@var \$model app\\models\\Decisions \*/`
 
-/\* \@var \$form ActiveForm \*/
+`/\* \@var \$form ActiveForm \*/`
 
-\$org = \$this-\>params['Resultsb21afmorgID'];
+`\$org = \$this-\>params['Resultsb21afmorgID'];`
 
-Yii::\$app-\>view-\>params['Resultsb21afmorgID'] = \$org;
+`Yii::\$app-\>view-\>params['Resultsb21afmorgID'] = \$org;`
 
-//Yii::\$app-\>view-\>params['orgID'] = \$org;
+`//Yii::\$app-\>view-\>params['orgID'] = \$org;`
 
-// Ορίζουμε τον Τίτλο της σελίδας
+`// Ορίζουμε τον Τίτλο της σελίδας`
 
-\$this-\>title = 'Αποφάσεις ανά ΑΦΜ για Οργανισμό';
+`\$this-\>title = 'Αποφάσεις ανά ΑΦΜ για Οργανισμό';`
 
-\$this-\>params['breadcrumbs'][] = \$this-\>title;
+`\$this-\>params['breadcrumbs'][] = \$this-\>title;`
 
-\$connection = \\Yii::\$app-\>db;
+`\$connection = \\Yii::\$app-\>db;`
 
-?\>
+`?\>`
 
-\<h1\>\<?= Html::encode(\$this-\>title) ?\>\</h1\>
+`\<h1\>\<?= Html::encode(\$this-\>title) ?\>\</h1\>`
 
-\<div class="row"\>
+`\<div class="row"\>`
 
-\<div class="col-lg-9"\>
+`\<div class="col-lg-9"\>`
 
-\<div style="width:100%"\>
+`\<div style="width:100%"\>`
 
-\<?php
+`\<?php`
 
-\$rows = 0;
+`\$rows = 0;`
 
-**// Θέτουμε το SQL ερώτημα**
+`**// Θέτουμε το SQL ερώτημα**`
 
-\$query = "SELECT awk.afm as ΑΦΜ, awk.name as ΕΠΩΝΥΜΙΑ, ROUND(SUM(awk.amount), 2) as ΠΟΣΟ, COUNT(awk.amount) as ΠΛΗΘΟΣ, ROUND(AVG(awk.amount), 2) as ΜΟ
+`\$query = "SELECT awk.afm as ΑΦΜ, awk.name as ΕΠΩΝΥΜΙΑ, ROUND(SUM(awk.amount), 2) as ΠΟΣΟ, COUNT(awk.amount) as ΠΛΗΘΟΣ, ROUND(AVG(awk.amount), 2) as ΜΟ`
 
-FROM decisions as dc, decisionsb21 as db21, amountwithkae as awk
+`FROM decisions as dc, decisionsb21 as db21, amountwithkae as awk`
 
-WHERE dc.ada=db21.b21\_ada AND awk.awk\_ada=dc.ada and dc.organizationId=".\$org."
+`WHERE dc.ada=db21.b21\_ada AND awk.awk\_ada=dc.ada and dc.organizationId=".\$org."`
 
-GROUP BY awk.afm
+`GROUP BY awk.afm`
 
-ORDER BY ΠΟΣΟ DESC
+`ORDER BY ΠΟΣΟ DESC`
 
-";
+`";`
 
-**// Γίνεται το ερώτημα και διαβάζουμε τα δεδομένα. Αποθηκεύουμε το ΑΦΜ και το ΠΟΣΟ σε δύο διαφορετικούς πίνακες, για την εμφάνιση του διαγράμματος.**
+`**// Γίνεται το ερώτημα και διαβάζουμε τα δεδομένα. Αποθηκεύουμε το ΑΦΜ και το ΠΟΣΟ σε δύο διαφορετικούς πίνακες, για την εμφάνιση του διαγράμματος.**`
 
-\$model = \$connection-\>createCommand(\$query);
+`\$model = \$connection-\>createCommand(\$query);`
 
-\$lines = \$model-\>queryAll();
+`\$lines = \$model-\>queryAll();`
 
-\$label = array();
+`\$label = array();`
 
-\$data = array();
+`\$data = array();`
 
-foreach (\$lines as \$line) {
+`foreach (\$lines as \$line) {`
 
-**\$label[] = \$line['ΑΦΜ'];**
+`**\$label[] = \$line['ΑΦΜ'];**`
 
-**\$data[] = \$line['ΠΟΣΟ'];**
+`**\$data[] = \$line['ΠΟΣΟ'];**`
 
-\$rows += 1;
+`\$rows += 1;`
 
-}
+`}`
 
-\$label = array\_slice(\$label, 0, 20);
+`\$label = array\_slice(\$label, 0, 20);`
 
-\$data = array\_slice(\$data, 0, 20);
+`\$data = array\_slice(\$data, 0, 20);`
 
-**// Δημιουργούμε με το ίδιο SQL ερώτημα ένα DataProvider για την εμφάνιση των αποτελεσμάτων στον πίνακα.**
+`**// Δημιουργούμε με το ίδιο SQL ερώτημα ένα DataProvider για την εμφάνιση των αποτελεσμάτων στον πίνακα.**`
 
-\$dataProvider = new SqlDataProvider([
+`\$dataProvider = new SqlDataProvider([`
 
-'sql' =\> "SELECT awk.afm as ΑΦΜ, awk.name as ΕΠΩΝΥΜΙΑ, ROUND(SUM(awk.amount), 2) as ΠΟΣΟ, COUNT(awk.amount) as ΠΛΗΘΟΣ, ROUND(AVG(awk.amount), 2) as ΜΟ
+`'sql' =\> "SELECT awk.afm as ΑΦΜ, awk.name as ΕΠΩΝΥΜΙΑ, ROUND(SUM(awk.amount), 2) as ΠΟΣΟ, COUNT(awk.amount) as ΠΛΗΘΟΣ, ROUND(AVG(awk.amount), 2) as ΜΟ`
 
-FROM decisions as dc, decisionsb21 as db21, amountwithkae as awk
+`FROM decisions as dc, decisionsb21 as db21, amountwithkae as awk`
 
-WHERE dc.ada=db21.b21\_ada AND awk.awk\_ada=dc.ada and dc.organizationId=".\$org."
+`WHERE dc.ada=db21.b21\_ada AND awk.awk\_ada=dc.ada and dc.organizationId=".\$org."`
 
-GROUP BY awk.afm
+`GROUP BY awk.afm`
 
-",
+`",`
 
-'totalCount' =\> \$rows,
+`'totalCount' =\> \$rows,`
 
-'pagination' =\> [
+`'pagination' =\> [`
 
-'pageSize' =\> 20,
+`'pageSize' =\> 20,`
 
-],
+`],`
 
-'sort' =\> [
+`'sort' =\> [`
 
-'attributes' =\> [
+`'attributes' =\> [`
 
-'ΠΟΣΟ',
+`'ΠΟΣΟ',`
 
-'ΠΛΗΘΟΣ',
+`'ΠΛΗΘΟΣ',`
 
-'ΜΟ',
+`'ΜΟ',`
 
-'ΑΦΜ'
+`'ΑΦΜ'`
 
-],
+`],`
 
-],
+`],`
 
-]);
+`]);`
 
-//\$searchModel = app\\models\\OrganisationsSearch::findAll();
+`//\$searchModel = app\\models\\OrganisationsSearch::findAll();`
 
-**// Εμφάνιση του Διαγράμματος**
+`**// Εμφάνιση του Διαγράμματος**`
 
-?\>
+`?\>`
 
-\<?= ChartJs::widget([
+`\<?= ChartJs::widget([`
 
-'type' =\> 'Bar',
+`'type' =\> 'Bar',`
 
-'options' =\> [
+`'options' =\> [`
 
-// 'width' =\> '600px',
+`// 'width' =\> '600px',`
 
-//'height' =\> '600px',
+`//'height' =\> '600px',`
 
-],
+`],`
 
-'data' =\> [
+`'data' =\> [`
 
-'labels' =\> \$label,
+`'labels' =\> \$label,`
 
-'datasets' =\> [
+`'datasets' =\> [`
 
-[
+`[`
 
-'fillColor' =\> "rgba(220,220,220,0.5)",
+`'fillColor' =\> "rgba(220,220,220,0.5)",`
 
-'strokeColor' =\> "rgba(220,220,220,1)",
+`'strokeColor' =\> "rgba(220,220,220,1)",`
 
-'pointColor' =\> "rgba(220,220,220,1)",
+`'pointColor' =\> "rgba(220,220,220,1)",`
 
-'pointStrokeColor' =\> "\#fff",
+`'pointStrokeColor' =\> "\#fff",`
 
-'data' =\> \$data,
+`'data' =\> \$data,`
 
-],
+`],`
 
-]
+`]`
 
-]
+`]`
 
-]);
+`]);`
 
-?\>
+`?\>`
 
-**// Εμφάνιση του πίνακα αποτελεσμάτων**
+`**// Εμφάνιση του πίνακα αποτελεσμάτων**`
 
-\<hr\>
+`\<hr\>`
 
-\<?= GridView::widget([
+`\<?= GridView::widget([`
 
-'dataProvider'=\> \$dataProvider,
+`'dataProvider'=\> \$dataProvider,`
 
-//'filterModel' =\> \$searchModel,
+`//'filterModel' =\> \$searchModel,`
 
-//'columns' =\> \$gridColumns,
+`//'columns' =\> \$gridColumns,`
 
-'responsive'=\>true,
+`'responsive'=\>true,`
 
-'export'=\>[
+`'export'=\>[`
 
-'fontAwesome'=\>true,
+`'fontAwesome'=\>true,`
 
-'showConfirmAlert'=\>false,
+`'showConfirmAlert'=\>false,`
 
-'target'=\>GridView::TARGET\_BLANK
+`'target'=\>GridView::TARGET\_BLANK`
 
-],
+`],`
 
-'hover'=\>true,
+`'hover'=\>true,`
 
-'pjax'=\>true,
+`'pjax'=\>true,`
 
-'showPageSummary'=\>true,
+`'showPageSummary'=\>true,`
 
-'panel'=\>[
+`'panel'=\>[`
 
-'type'=\>'primary',
+`'type'=\>'primary',`
 
-'heading'=\>'ΠΟΣΑ ΑΝΑ ΑΦΜ ΓΙΑ ΟΡΓΑΝΙΣΜΟ '.\$org
+`'heading'=\>'ΠΟΣΑ ΑΝΑ ΑΦΜ ΓΙΑ ΟΡΓΑΝΙΣΜΟ '.\$org`
 
-]
+`]`
 
-]); ?\>
+`]); ?\>`
 
-\</div\>
+`\</div\>`
 
-\</div\>
+`\</div\>`
 
-\</div\>`
+`\</div\>``
