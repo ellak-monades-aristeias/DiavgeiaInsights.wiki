@@ -382,7 +382,7 @@ return \$this-\>render('resultsb21afm');
 
 Και τέλος δημιουργούμε το περιεχόμενο του αρχείου **views/resultsb21afm.php**
 
-\<?php
+\`<?php
 
 use yii\\helpers\\Html;
 
@@ -603,3 +603,4 @@ GROUP BY awk.afm
 \</div\>
 
 \</div\>
+`
